@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+ui_path_event.egg-info/PKG-INFO
+ui_path_event.egg-info/SOURCES.txt
+ui_path_event.egg-info/dependency_links.txt
+ui_path_event.egg-info/requires.txt
+ui_path_event.egg-info/top_level.txt

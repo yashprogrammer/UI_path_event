@@ -1,0 +1,15 @@
+[project]
+name = "ui-path-event"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "langchain-community",
+    "langgraph",
+    "chromadb",
+    "python-dotenv",
+    "ipykernel",
+]
